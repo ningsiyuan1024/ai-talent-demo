@@ -1,114 +1,56 @@
 # Talent2Business
 
-**把你的天赋，变成一门生意。**
+**把你的天赋，变成一门生意。**　[自己试一遍](https://talent2product.asymmetry1024.chatgpt.site/) · [直接看一笔示例](https://talent2product.asymmetry1024.chatgpt.site/apps/talent-reader/index.html?example=event)
 
-[在线体验 Demo](https://talent2product.asymmetry1024.chatgpt.site/) · [早期前端原型](https://github.com/ningsiyuan1024/ai-talent-demo) · [LangGraph 访谈与报告生成后端](https://github.com/ningsiyuan1024/ai-talent-career-copilot)
+[![Talent2Business 像素小镇，进入天赋解读师、才华报价器或闲虾工坊](docs/t2b-home.jpg)](https://talent2product.asymmetry1024.chatgpt.site/)
 
-## 从职业规划到 Talent2Business
+## 我当时做了什么
 
-2026 年初，我和团队做了一款 AI 生涯咨询产品。我负责产品设计和 AI 应用开发，参与了从访谈原型到小程序和 App 上线的全过程。用户讲出几段自己做得好的事，系统从中提取能力线索，匹配有相似经历的人物，生成一份个人报告。
+2026 年初，我和团队做了一款 AI 生涯咨询产品。我负责产品设计和 AI 应用开发，参与了从第一版访谈原型到小程序和 App 上线的全过程。
 
-创业期间，产品累计服务 **3,000+ 单次付费用户**和 **500+ 订阅用户**。我也参与了合作账号的内容运营，账号粉丝从 **5,000 增至 2 万**。这些数字来自当时上线的产品和合作账号。
+我在设计访谈时，会先请用户回忆一件具体的小事。比如有人说「朋友办活动，总来找我帮忙」，接下来就追问他做了哪些决定、别人给了什么反馈。我希望用户读到报告里的判断时，还能想起自己讲过的那件事。
 
-后来，我把报告之后的两步也做成了工具。比如，一个常帮朋友拍照的人，可以先梳理自己擅长的拍摄场景，再按工时和交付要求给出报价，最后把样片、服务说明和报价单打包给客户。现在我把这三个环节整理成了 **Talent2Business**，开放给大家体验。
+在那段创业经历里，产品累计服务 **3,000+ 单次付费用户**和 **500+ 订阅用户**。我也参与了合作账号的内容运营，账号粉丝从 **5,000 增至 2 万**。
 
-## 试用三个工具
+## 现在开放的 Demo
 
-| 工具 | 体验内容 | 产出 |
+这次我想把报告之后的两步也做出来。一位擅长组织活动的人，可以替客户筹办一场分享会，按工时收费。也可以把自己反复用到的表格整理出来，卖给想自己办活动的人。
+
+用阿禾的 **30 人分享会** 试一遍。下面的金额来自示例试算。
+
+| 打开工具 | 动手试一下 | 带走的东西 |
 | --- | --- | --- |
-| [天赋解读师](https://talent2product.asymmetry1024.chatgpt.site/apps/talent-reader/index.html) | 通过引导式访谈梳理经历，匹配 Role Model | 个人选秀报告 |
-| [才华报价器](https://talent2product.asymmetry1024.chatgpt.site/apps/talent-pricing/index.html) | 根据工时、时薪和项目条件试算三档价格 | 客户报价单 |
-| [闲虾工坊](https://talent2product.asymmetry1024.chatgpt.site/apps/clawpack/index.html) | 整理作品文件和交付说明 | ZIP 工具包与上架文案 |
+| [天赋解读师](https://talent2product.asymmetry1024.chatgpt.site/apps/talent-reader/index.html?example=event) | 展开「组织」查看访谈原话。改一条回答，看看人物匹配和属性怎么变。 | 可保存的选秀卡 |
+| [才华报价器](https://talent2product.asymmetry1024.chatgpt.site/apps/talent-pricing/index.html?example=event) | 12 小时 × 150 元/小时，建议价 **1,800 元**。输入 1,200 元预算，看看能覆盖多少工时。 | 不含内部成本的客户报价单 |
+| [闲虾工坊](https://talent2product.asymmetry1024.chatgpt.site/apps/clawpack/index.html?example=event) | 三份空白模板合计 **39 元**。去掉 8 元的复盘模板，核对文件和价格。 | 含使用说明的 ZIP |
 
-在线 Demo 使用本地规则进行访谈匹配和报价试算，进度保存在当前浏览器。闲虾工坊的上架流程只在本机演示。
+[![阿禾的访谈报告、服务报价和工坊选材界面](docs/tools-real.jpg)](https://talent2product.asymmetry1024.chatgpt.site/apps/talent-reader/index.html?example=event)
 
-## 本仓库里的早期原型
+示例和个人草稿分开保存。在线版使用本地规则匹配人物、试算报价。在「我的文件」里选中的文件只在当前页面打包，集市试发仅自己可见。
 
-这里保留了最初的 React 前端，用模拟数据展示从三轮对话到天赋雷达、名人匹配和职业推荐的流程。下面的运行说明对应这个原型。完整的三款工具可在 [在线 Demo](https://talent2product.asymmetry1024.chatgpt.site/) 中体验。
+## 代码入口
 
-## 产品流程
+| 版本 | 适合查看的内容 |
+| --- | --- |
+| [当前在线版](https://talent2product.asymmetry1024.chatgpt.site/) | 六轮访谈、报价和打包。打开首页即可体验。 |
+| [本仓库的 React 原型](./src/App.jsx) | 三步对话、八维雷达图、人物匹配和职业推荐。演示数据见 [src/data](./src/data)。 |
+| [LangGraph 后端](https://github.com/ningsiyuan1024/ai-talent-career-copilot) | [访谈暂停与恢复](https://github.com/ningsiyuan1024/ai-talent-career-copilot/blob/deepseek-mainline-handoff-20260419/ai_talent/graphs/profile_interview.py) · [报告工作流](https://github.com/ningsiyuan1024/ai-talent-career-copilot/blob/deepseek-mainline-handoff-20260419/ai_talent/graphs/talent_workflow.py) · [评测方案](https://github.com/ningsiyuan1024/ai-talent-career-copilot/blob/deepseek-mainline-handoff-20260419/docs/ai-talent-evaluation-plan.md) · [验收记录](https://github.com/ningsiyuan1024/ai-talent-career-copilot/blob/deepseek-mainline-handoff-20260419/docs/acceptance.md) |
 
-```
-欢迎页 → AI 对话引导(3步) → AI 分析动画 → 天赋报告(4 Tab)
-```
-
-| 阶段 | 页面 | 核心体验 |
-|------|------|----------|
-| Welcome | WelcomeScreen | InsightOrb 呼吸动画 + 品牌入场 |
-| Onboard | AIChatOnboarding | 对话式天赋发现，AI 逐条确认 |
-| Analysis | AIAnalysisScreen | 4 步管线动画（分析→匹配→推荐→生成） |
-| Report | ReportDashboard | 总览/名人/职业/我的 4 Tab |
-
-## 核心功能
-
-- **对话式天赋发现** — AI 引导用户描述 3 个高光时刻，取代传统表单
-- **天赋雷达图** — ECharts 8 维度可视化，支持交互缩放
-- **名人匹配** — 基于天赋维度匹配历史名人，可展开详情
-- **职业推荐** — 含发展路径、技能要求的结构化推荐卡片
-- **InsightOrb** — 贯穿全流程的 AI 之眼视觉符号（4 种生命状态）
-- **PhaseTransition** — 阶段切换全屏光效过渡动画
-
-## 技术栈
-
-| 技术 | 用途 |
-|------|------|
-| Vite 8 | 构建工具 |
-| React 19 | UI 框架 |
-| Tailwind CSS v4 | 样式系统（爱马仕橙主题） |
-| Framer Motion | 动画引擎 |
-| ECharts 6 | 雷达图可视化 |
-| Lucide React | 图标库 |
-
-## 快速开始
+<details>
+<summary>在本地运行早期 React 原型</summary>
 
 ```bash
-# 克隆仓库
 git clone https://github.com/ningsiyuan1024/ai-talent-demo.git
 cd ai-talent-demo
-
-# 安装依赖
 npm install
-
-# 启动开发服务器
 npm run dev
-
-# 构建生产版本
-npm run build
 ```
 
-## 项目结构
+前端使用 React 19、Vite 8、Tailwind CSS 4、Framer Motion 和 ECharts 6。运行 `npm run build` 构建，运行 `npm run lint` 检查代码。
 
-```
-src/
-├── App.jsx                    # 状态机驱动（5 阶段 phase）
-├── index.css                  # 全局样式 + 3 级阴影体系
-├── components/
-│   ├── WelcomeScreen.jsx      # 欢迎页
-│   ├── AIChatOnboarding.jsx   # AI 对话引导
-│   ├── AIAnalysisScreen.jsx   # AI 分析动画
-│   ├── ReportDashboard.jsx    # 报告仪表盘（4 Tab）
-│   ├── InsightOrb.jsx         # AI 之眼视觉符号
-│   ├── PhaseTransition.jsx    # 阶段切换过渡
-│   ├── TalentRadarChart.jsx   # 天赋雷达图
-│   ├── CelebrityMatchCard.jsx # 名人匹配卡片
-│   ├── CareerRecommendationCard.jsx # 职业推荐卡片
-│   ├── TalentScoreBar.jsx     # 天赋得分条
-│   ├── TalentInterpretationCard.jsx # 天赋解读卡
-│   ├── MobileFrame.jsx        # 移动端壳层
-│   └── ...
-└── data/
-    ├── mockUser.js            # 用户模拟数据
-    ├── celebrities.js         # 名人库
-    └── careers.js             # 职业库
-```
+从 [访谈界面](./src/components/AIChatOnboarding.jsx) 开始读，沿 [页面状态切换](./src/App.jsx) 查看用户回答如何进入 [报告页](./src/components/ReportDashboard.jsx)。
 
-## 设计体系
-
-- **色彩**：爱马仕橙（Hermès Orange）为品牌色，奶油白为底色
-- **阴影**：3 级柔光阴影（card-shadow / card-elevated / card-floating）
-- **圆角**：卡片 24px（rounded-3xl）、按钮/输入 16px（rounded-2xl）
-- **过渡**：cubic-bezier(0.4, 0, 0.2, 1) 标准化缓动
-- **玻璃拟态**：glass-card 毛玻璃效果 + hover 状态
+</details>
 
 ## License
 
